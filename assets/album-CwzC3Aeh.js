@@ -1,1 +1,0 @@
-import{i as f}from"./PhotoModal-BWJIyTxA.js";const s=.5;function u(n,t){let e=0;const i=Math.min(n.length,t.length);for(let r=0;r<i;r+=1){const o=n[r]-t[r];e+=o*o}return Math.sqrt(e)}function a(n,t,e=s){return n.length===0||t.length===0?!1:u(n,t)<=e}function l(n,t,e=s){return t.some(i=>a(n,i,e))}function h(n,t){return f(t.filter(e=>l(n,e.faceVectors)))}export{h as a};
